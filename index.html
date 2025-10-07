@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academy of Hope - Phase 3 Deliverables Matrix</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .subtitle {
+            margin-top: 5px;
+            opacity: 0.9;
+        }
+        .track-section {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th {
+            background-color: #f8f9fa;
+            color: #333;
+            font-weight: 600;
+            text-align: left;
+            padding: 12px;
+            border-bottom: 2px solid #dee2e6;
+        }
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #dee2e6;
+        }
+        tr:hover {
+            background-color: #f8f9fa;
+        }
+        .track-a {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .track-b {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .owner-aoh {
+            background-color: #cce5ff;
+            color: #004085;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 11px;
+        }
+        .owner-optima {
+            background-color: #e2e3e5;
+            color: #383d41;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 11px;
+        }
+        .footer {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: white;
+            border-radius: 10px;
+            font-size: 14px;
+            color: #666;
+        }
+        .legend {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        @media print {
+            body {
+                background-color: white;
+            }
+            .track-section {
+                box-shadow: none;
+                border: 1px solid #dee2e6;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Academy of Hope x OptimaNova AI</h1>
+        <div class="subtitle">Phase 3 Implementation - Deliverables Matrix</div>
+        <div class="subtitle">Effective Date: October 7, 2025</div>
+    </div>
+
+    <div class="legend">
+        <span><strong>Track A:</strong> <span class="track-a">TRACK A</span> = Can proceed immediately</span>
+        <span><strong>Track B:</strong> <span class="track-b">TRACK B</span> = Requires finalized SOPs</span>
+    </div>
+
+    <div class="track-section">
+        <h2>Track A - Immediate Start (Non-SOP Dependent)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Deliverable</th>
+                    <th>Owner</th>
+                    <th>Definition of Done</th>
+                    <th>Dependencies</th>
+                    <th>Due Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Power BI Dashboard MVP</strong><br>Enrollment, grants, operations KPIs</td>
+                    <td><span class="owner-aoh">AoH Data Lead</span> + <span class="owner-optima">OptimaNova</span></td>
+                    <td>• Dashboard refreshes <60 min<br>• Core KPIs visible<br>• Dropout risk indicator live<br>• Weekly insights published</td>
+                    <td>• Access to data sources<br>• KPI definitions approved</td>
+                    <td><strong>Nov 6, 2025</strong><br>(Day 30)</td>
+                </tr>
+                <tr>
+                    <td><strong>IT/Ops SLA Matrix</strong><br>Ticket prioritization & response times</td>
+                    <td><span class="owner-aoh">VP Operations</span></td>
+                    <td>• SLA matrix documented<br>• ≥85% tickets resolved within SLA<br>• Ticket bot configured</td>
+                    <td>• IT team input<br>• Ops approval</td>
+                    <td><strong>Oct 21, 2025</strong><br>(2 weeks)</td>
+                </tr>
+                <tr>
+                    <td><strong>AI Governance Policy</strong><br>Privacy & ethics framework</td>
+                    <td><span class="owner-aoh">CEO</span> + <span class="owner-aoh">HR</span></td>
+                    <td>• Policy drafted & reviewed<br>• Executive approval<br>• Staff communication sent</td>
+                    <td>• Legal review<br>• Board notification</td>
+                    <td><strong>Dec 6, 2025</strong><br>(Day 60)</td>
+                </tr>
+                <tr>
+                    <td><strong>Workflow Automation #1</strong><br>IT Device Request</td>
+                    <td><span class="owner-optima">OptimaNova</span></td>
+                    <td>• Flow deployed to production<br>• Monitoring active<br>• 50% reduction in manual processing</td>
+                    <td>• Power Platform access<br>• IT process documented</td>
+                    <td><strong>Dec 6, 2025</strong><br>(Day 60)</td>
+                </tr>
+                <tr>
+                    <td><strong>Workflow Automation #2</strong><br>Routine Data Syncs</td>
+                    <td><span class="owner-optima">OptimaNova</span></td>
+                    <td>• Automated sync between systems<br>• Error handling in place<br>• Daily run logs available</td>
+                    <td>• System API access<br>• Data mapping complete</td>
+                    <td><strong>Dec 6, 2025</strong><br>(Day 60)</td>
+                </tr>
+                <tr>
+                    <td><strong>AI Champions Program</strong><br>Change management cohort</td>
+                    <td><span class="owner-aoh">HR</span> + <span class="owner-optima">OptimaNova</span></td>
+                    <td>• 8+ champions identified<br>• Kickoff meeting held<br>• Playbook distributed</td>
+                    <td>• Champion volunteers<br>• Meeting schedule set</td>
+                    <td><strong>Nov 6, 2025</strong><br>(Day 30)</td>
+                </tr>
+                <tr>
+                    <td><strong>Quarterly Training #1</strong><br>Lunch & Learn session</td>
+                    <td><span class="owner-optima">OptimaNova</span></td>
+                    <td>• Session delivered<br>• 75%+ attendance<br>• Feedback collected</td>
+                    <td>• Staff availability<br>• Training materials ready</td>
+                    <td><strong>Nov 15, 2025</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="track-section">
+        <h2>Track B - SOP-Dependent (Winter 2025 Start)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Deliverable</th>
+                    <th>Owner</th>
+                    <th>Definition of Done</th>
+                    <th>Dependencies</th>
+                    <th>Due Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Knowledge Hub</strong><br>SharePoint with 50 SOPs</td>
+                    <td><span class="owner-aoh">Knowledge Owners</span> + <span class="owner-optima">OptimaNova</span></td>
+                    <td>• 50 SOPs published<br>• Viva tagging active<br>• 90% search success rate<br>• Governance playbook live</td>
+                    <td>• <strong>BLOCKED: Final SOPs from AoH</strong><br>• SharePoint access<br>• Dept approval</td>
+                    <td><strong>30 days after SOP delivery</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Ask AoH 2.0</strong><br>Teams AI Assistant</td>
+                    <td><span class="owner-optima">OptimaNova</span></td>
+                    <td>• Teams app deployed<br>• Cites SharePoint sources<br>• 70% staff adoption<br>• Usage dashboard live</td>
+                    <td>• <strong>BLOCKED: Knowledge Hub complete</strong><br>• Azure OpenAI access</td>
+                    <td><strong>45 days after SOP delivery</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>30-Day Onboarding Path</strong><br>AI-guided new hire journey</td>
+                    <td><span class="owner-aoh">HR</span> + <span class="owner-aoh">IT</span></td>
+                    <td>• Onboarding path documented<br>• AI assistant configured<br>• Ramp time: 30→15 days<br>• New hire feedback positive</td>
+                    <td>• <strong>BLOCKED: HR SOPs finalized</strong><br>• Onboarding checklist</td>
+                    <td><strong>45 days after SOP delivery</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Workflow Automation #3</strong><br>Learner Intake Process</td>
+                    <td><span class="owner-optima">OptimaNova</span></td>
+                    <td>• Online intake form live<br>• Auto-creates CRM entry<br>• Welcome email triggered<br>• No duplicate data entry</td>
+                    <td>• <strong>BLOCKED: Enrollment SOPs</strong><br>• CRM access</td>
+                    <td><strong>60 days after SOP delivery</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Workflow Automation #4</strong><br>HR Onboarding Checklist</td>
+                    <td><span class="owner-optima">OptimaNova</span></td>
+                    <td>• Checklist automated<br>• Training reminders sent<br>• Progress tracking live</td>
+                    <td>• <strong>BLOCKED: HR SOPs finalized</strong><br>• HRIS integration</td>
+                    <td><strong>60 days after SOP delivery</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>Workflow Automation #5</strong><br>Standard Communications</td>
+                    <td><span class="owner-optima">OptimaNova</span></td>
+                    <td>• Template library built<br>• Approval workflow active<br>• Distribution automated</td>
+                    <td>• <strong>BLOCKED: Comms SOPs</strong><br>• Template approval</td>
+                    <td><strong>75 days after SOP delivery</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">
+        <strong>Change Control Process:</strong>
+        <ul>
+            <li>Any changes to deliverables, timelines, or success criteria require written Change Request</li>
+            <li>Change requests must document: rationale, impact analysis, timeline adjustment, and budget implications</li>
+            <li>Bi-weekly status reviews with change log maintained</li>
+            <li>SOP delivery delays automatically trigger Track B timeline adjustments</li>
+        </ul>
+        <strong>Next Steps:</strong>
+        <ol>
+            <li>Confirm Track A items can proceed immediately</li>
+            <li>Set target date for SOP finalization</li>
+            <li>Schedule bi-weekly check-ins starting October 14, 2025</li>
+        </ol>
+    </div>
+</body>
+</html>
